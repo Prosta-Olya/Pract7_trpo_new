@@ -1,0 +1,60 @@
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\bin\Debug\net8.0-windows\Pract7.exe
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\bin\Debug\net8.0-windows\Pract7.deps.json
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\bin\Debug\net8.0-windows\Pract7.runtimeconfig.json
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\bin\Debug\net8.0-windows\Pract7.dll
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\bin\Debug\net8.0-windows\Pract7.pdb
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.cache
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.lref
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.g.resources
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfoInputs.cache
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfo.cs
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.csproj.CoreCompileInputs.cache
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.dll
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\refint\Pract7.dll
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.pdb
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\Pract7.genruntimeconfig.cache
+C:\Users\Ольга\Desktop\ТРПО\pract7_TRPO-main\Pract7\obj\Debug\net8.0-windows\ref\Pract7.dll
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.exe
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.deps.json
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.runtimeconfig.json
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.dll
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.pdb
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.cache
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.lref
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.g.resources
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfoInputs.cache
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfo.cs
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.csproj.CoreCompileInputs.cache
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.dll
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\refint\Pract7.dll
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.pdb
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.genruntimeconfig.cache
+C:\Сивер Пр-31\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\ref\Pract7.dll
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.exe
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.deps.json
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.runtimeconfig.json
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.dll
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\bin\Debug\net8.0-windows\Pract7.pdb
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.cache
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7_MarkupCompile.lref
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.g.resources
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfoInputs.cache
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.AssemblyInfo.cs
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.csproj.CoreCompileInputs.cache
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.dll
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\refint\Pract7.dll
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.pdb
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\Pract7.genruntimeconfig.cache
+C:\Users\Ольга\Desktop\pr7_TRPO-master\pr7_TRPO-master\Pract7\obj\Debug\net8.0-windows\ref\Pract7.dll
